@@ -1,0 +1,72 @@
+TODO:
+
+Task                  Story points (hrs - probably overestimate):
+-----------------------------------
+
+Build RNN Model:    - Chinmayee
+    Implement Simple RNN    2   - Chinmayee
+    ---Adapt to use Attention---
+    Plan Attention system   5   - Chinmayee
+    Implement Attention MLP 3   - Chinmayee
+    Combine context vectors 3   - Chinmayee
+    ---Make windowed---
+    Change to use Windows   3   - Chinmayee
+    Takes parameters (Window size, Number of Windows)   1   - Chinmayee
+
+*** All Above Completed by Nov. 26th ***
+
+
+Graphs to plot data    4-5      - Chinmayee
+
+Functions to track data on various Models and parameters:   - Casey
+    Perplexity Per book     1   - Casey
+        - To be written: Will be measured on fully trained models
+    Long-range perplexity   3   - Casey
+        - Not really a thing???
+
+*** All Above Completed by Nov. 30th ***
+
+
+Capture data on models      10
+    - Pytorch RNN
+    - Pytorch LSTM
+    - Sliding Window RNN
+
+*** All Above Completed by Dec. 2nd ***
+
+
+Write Paper             10/15   - Break down later
+     
+Make Presentation       3       - Chinmayee
+Make Presentation       3       - Casey
+
+
+*** All Above Completed by Dec. 7th ***
+
+
+Somewhat optional Data tasks:
+    Clean data              3-4 
+    Split out a challenging / Easy test set??   2   -> Code in place (Just need to select hard/easy data from test set)
+
+
+
+Completed:
+-------------------------
+Import & format data    1   - Casey
+Build Train/Test sets   2   - Casey
+
+Implement pytorch RNN   3   - Casey
+Implement pytorch LSTM  3   - Casey
+Function to run models on same data and collect output  4   - Casey
+Function to run multiple models at once 1   - Casey
+Function to train hyperparameters   3  - Casey
+
+Functions to track data on various Models and parameters:   - Casey
+    Perplexity              1   - Casey
+    Prediction (accuracy)   1   - Casey
+    Time per epoch          1   - Casey
+    Tokens/s                1   - Casey
+    Peak Memory usage       2   - Casey
+    Gradient Norm           1   - Casey
+    Top 5 accuracy          1   - Casey
+
